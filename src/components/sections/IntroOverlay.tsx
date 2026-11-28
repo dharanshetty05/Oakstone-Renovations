@@ -90,7 +90,7 @@ export function IntroOverlay({ onComplete }: IntroOverlayProps) {
         duration: EXIT_DURATION / 1000,
         ease: EASE_EXIT,
       }}
-      className="fixed inset-0 z-[60] flex items-center justify-center bg-[#f4f1eb]"
+      className="fixed inset-0 z-60 flex items-center justify-center bg-[#f4f1eb]"
       style={{ willChange: "transform" }}
     >
       <div className="flex flex-col items-center px-6">
