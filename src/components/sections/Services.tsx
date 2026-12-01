@@ -302,7 +302,7 @@ make a space work well every day.
               transition={{ duration: 0.4, ease }}
               className={cn(
                 "group relative isolate",
-                "min-h-[390px] sm:min-h-[440px]",
+                "min-h-97.5 sm:min-h-110",
                 "overflow-hidden rounded-[22px]",
                 "bg-[#26372D]",
                 service.layout
@@ -343,10 +343,10 @@ make a space work well every day.
               <div
                 aria-hidden="true"
                 className={cn(
-                  "absolute inset-0 z-[1]",
-                  "bg-gradient-to-t",
+                  "absolute inset-0 z-1",
+                  "bg-linear-to-t",
                   "from-[#101B15]/90",
-                  "via-[#101B15]/25 via-[48%]",
+                  "via-[#101B15]/25 via-48%",
                   "to-[#101B15]/5",
                   "transition-all duration-700",
                   "group-hover:from-[#101B15]/95"
@@ -354,7 +354,7 @@ make a space work well every day.
               />
 
               {/* Service number */}
-              <div className="absolute left-7 top-7 z-[2] flex items-center gap-3 sm:left-9 sm:top-9">
+              <div className="absolute left-7 top-7 z-2 flex items-center gap-3 sm:left-9 sm:top-9">
                 <span className="text-[12px] font-semibold tracking-[0.16em] text-[#F3EEE3]">
                   {service.number}
                 </span>
@@ -366,9 +366,9 @@ make a space work well every day.
               </div>
 
               {/* Service content */}
-              <div className="absolute inset-x-0 bottom-0 z-[2] p-7 sm:p-9">
+              <div className="absolute inset-x-0 bottom-0 z-2 p-7 sm:p-9">
                 <div className="flex items-end justify-between gap-5">
-                  <div className="max-w-[520px]">
+                  <div className="max-w-130">
                     <h3
                       className={cn(
                         "text-[27px] font-semibold",
@@ -382,7 +382,7 @@ make a space work well every day.
 
                     <p
                       className={cn(
-                        "mt-3 max-w-[430px]",
+                        "mt-3 max-w-107.5",
                         "text-[14px] leading-[1.75]",
                         "text-[#F3EEE3]/80 sm:text-[15px]"
                       )}
@@ -419,7 +419,7 @@ make a space work well every day.
                   <div
                     aria-hidden="true"
                     className={cn(
-                      "hidden h-[50px] w-[50px] shrink-0",
+                      "hidden h-12.5 w-12.5 shrink-0",
                       "items-center justify-center",
                       "rounded-full border border-white/40",
                       "bg-white/10 text-white",
