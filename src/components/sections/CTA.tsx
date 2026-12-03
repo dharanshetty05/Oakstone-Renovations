@@ -20,13 +20,13 @@ export function FinalCTA() {
   const revealVariants = {
     hidden: {
       opacity: 0,
-      y: reduceMotion ? 0 : 16,
+      y: reduceMotion ? 0 : 14,
     },
     visible: {
       opacity: 1,
       y: 0,
       transition: {
-        duration: reduceMotion ? 0 : 0.7,
+        duration: reduceMotion ? 0 : 0.65,
         ease,
       },
     },
@@ -43,66 +43,77 @@ export function FinalCTA() {
         lg:px-10 lg:py-20
       "
     >
-      <div className="mx-auto w-full max-w-[1440px]">
-
-        {/* CTA PANEL */}
-
+      <div className="mx-auto w-full max-w-[1320px]">
         <motion.div
           initial={reduceMotion ? false : "hidden"}
           whileInView="visible"
           viewport={{ once: true, amount: 0.2 }}
           variants={revealVariants}
           className="
-            relative overflow-hidden
-            rounded-[20px]
+            overflow-hidden
+            rounded-[16px]
+            border border-[#F3EEE3]/15
             bg-[#193B2D]
-            sm:rounded-[24px]
-            lg:rounded-[28px]
+            sm:rounded-[18px]
+            lg:rounded-[20px]
           "
         >
-          {/* CONTENT */}
-
           <div
             className="
-              grid grid-cols-1
-              gap-12
-              px-7 py-12
-              sm:px-12 sm:py-16
-              lg:grid-cols-[1.2fr_0.8fr]
-              lg:items-end
+              flex flex-col
+              gap-8
+              px-6 py-9
+              sm:px-9 sm:py-11
+              lg:flex-row
+              lg:items-center
+              lg:justify-between
               lg:gap-16
-              lg:px-16 lg:py-16
-              xl:px-20 xl:py-20
+              lg:px-12 lg:py-12
+              xl:px-16
             "
           >
+            {/* LEFT: CONTENT */}
 
-            {/* LEFT: HEADLINE + CTA */}
-
-            <div className="flex flex-col items-start">
-
+            <div className="min-w-0 flex-1 max-w-[850px]">
               <h2
                 id="final-cta-heading"
                 className={cn(
                   typography.h2,
-                  "max-w-[760px]",
-                  "!text-[clamp(2.7rem,5.5vw,5rem)]",
-                  "!leading-[1.08]",
-                  "!tracking-[-0.045em]",
+                  "max-w-[780px]",
+"!text-[clamp(1.75rem,2.8vw,2.5rem)]",
+"!leading-[1.2]",
+"!tracking-[-0.035em]",
                   "!text-[#F3EEE3]",
                   "text-balance"
                 )}
               >
-                A better home begins
-                <br className="hidden sm:block" />
-                with a{" "}
-                <span className="italic font-normal">
+                A better home begins with a{" "}
+                <span className="font-normal italic">
                   thoughtful
                 </span>{" "}
                 renovation.
               </h2>
 
-              {/* PRIMARY CTA */}
+              <p
+                className={cn(
+                  typography.small,
+                  "mt-3 max-w-[750px]",
+                  "!text-[14px] sm:!text-[15px]",
+                  "!leading-[1.8]",
+                  "!text-[#F3EEE3]/75",
+                  "text-pretty"
+                )}
+              >
+                From reimagining a single room to
+                transforming your entire home, we
+                create spaces that feel considered,
+                comfortable and distinctly yours.
+              </p>
+            </div>
 
+            {/* RIGHT: CTA */}
+
+            <div className="flex shrink-0 flex-col items-start lg:items-end">
               <motion.a
                 href={emailHref}
                 whileHover={
@@ -116,18 +127,16 @@ export function FinalCTA() {
                   ease,
                 }}
                 className={cn(
-                  "group mt-9",
-                  "inline-flex min-h-[60px]",
+                  "group inline-flex min-h-[54px]",
                   "w-full sm:w-auto",
                   "items-center justify-center gap-3",
                   "rounded-full",
                   "border border-[#F3EEE3]",
                   "bg-[#F3EEE3]",
-                  "px-8 py-4",
-                  "text-[15px] font-semibold",
+                  "px-7 py-3.5",
+                  "text-[14px] font-semibold",
                   "tracking-[-0.015em]",
                   "text-[#193B2D]",
-                  "shadow-[0_8px_28px_rgba(0,0,0,0.12)]",
                   "transition-colors duration-300",
                   "hover:border-white hover:bg-white",
                   "focus-visible:outline-none",
@@ -140,7 +149,7 @@ export function FinalCTA() {
                 <span>Discuss Your Project</span>
 
                 <ArrowRight
-                  size={19}
+                  size={17}
                   strokeWidth={1.8}
                   aria-hidden="true"
                   className="
@@ -149,40 +158,7 @@ export function FinalCTA() {
                   "
                 />
               </motion.a>
-
             </div>
-
-            {/* RIGHT: SUPPORTING COPY */}
-
-            <motion.div
-              initial={reduceMotion ? false : "hidden"}
-              whileInView="visible"
-              viewport={{ once: true, amount: 0.2 }}
-              variants={revealVariants}
-              className="
-                flex items-end
-                lg:justify-end
-                lg:pb-2
-              "
-            >
-              <p
-                className={cn(
-                  typography.small,
-                  "max-w-[460px]",
-                  "!text-[15px]",
-                  "sm:!text-[17px]",
-                  "!leading-[1.8]",
-                  "!text-[#F3EEE3]/80",
-                  "text-pretty"
-                )}
-              >
-                From reimagining a single room to
-                transforming your entire home, we
-                create spaces that feel considered,
-                comfortable and distinctly yours.
-              </p>
-            </motion.div>
-
           </div>
         </motion.div>
       </div>
